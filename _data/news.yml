@@ -1,4 +1,8 @@
 
+- date: 2026-12-02
+  text: "Our paper **EEGFlow**, a universal text-guided flow matching model for zero-shot EEG synthesis, has been accepted to **AAAI 2027**!"
+  text_zh: "我们的通用文本引导零样本脑电生成模型 **EEGFlow** 被 **AAAI 2027** 录用！"
+  
 - date: 2026-09-30
   text: "Our EEG foundation model, **LEGEND**, has been shortlisted for the **MICCAI 2026 Best Paper Award (Top 0.5%)**!"
   text_zh: "我们的脑电信号基础模型 **LEGEND** 入围 **MICCAI 2026 最佳论文奖（Top 0.5%）**！"
