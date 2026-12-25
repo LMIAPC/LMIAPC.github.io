@@ -9,6 +9,21 @@ nav_order: 2
 
 <!-- _pages/publications.md -->
 
+<style>
+/* Match the publication badges on the home page. */
+.publications .abbr .badge,
+.publications .abbr abbr {
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+  line-height: 1.3 !important;
+  border-radius: 6px !important;
+  text-align: center !important;
+  box-sizing: border-box;
+}
+</style>
+
 <!-- Bibsearch Feature -->
 
 {% include bib_search.liquid %}
